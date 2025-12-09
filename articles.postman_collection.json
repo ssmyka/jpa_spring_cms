@@ -1,0 +1,555 @@
+{
+	"info": {
+		"name": "Article API Test Suite",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Create Articles",
+			"item": [
+				{
+					"name": "Create Article 1",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"pm.collectionVariables.set(\"articleId1\", jsonData.id);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"The Future of AI\",\n    \"text\": \"Exploring the impact of artificial intelligence on society.\",\n    \"creationDate\": \"2024-07-29T10:00:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/ai.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Article 2",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"pm.collectionVariables.set(\"articleId2\", jsonData.id);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"A Guide to Spring Boot\",\n    \"text\": \"A comprehensive guide to building applications with Spring Boot.\",\n    \"creationDate\": \"2024-07-29T11:00:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/springboot.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Article 3",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"pm.collectionVariables.set(\"articleId3\", jsonData.id);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"The Art of Unit Testing\",\n    \"text\": \"Best practices for writing effective unit tests.\",\n    \"creationDate\": \"2024-07-29T12:00:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/testing.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Article 4",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"pm.collectionVariables.set(\"articleId4\", jsonData.id);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Containerization with Docker\",\n    \"text\": \"An introduction to Docker and containerization concepts.\",\n    \"creationDate\": \"2024-07-29T13:00:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/docker.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Article 5",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"pm.collectionVariables.set(\"articleId5\", jsonData.id);"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"REST API Design Best Practices\",\n    \"text\": \"Guidelines for designing clean and maintainable REST APIs.\",\n    \"creationDate\": \"2024-07-29T14:00:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/api.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Update Articles",
+			"item": [
+				{
+					"name": "Update Article 1",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"The Bright Future of AI\",\n    \"text\": \"This is the updated text for the AI article.\",\n    \"creationDate\": \"2024-07-29T10:05:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/ai_updated.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId1}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId1}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Update Article 2",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"An Updated Guide to Spring Boot\",\n    \"text\": \"This is the updated text for the Spring Boot article.\",\n    \"creationDate\": \"2024-07-29T11:05:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/springboot_updated.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId2}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId2}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Update Article 3",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"The Fine Art of Unit Testing\",\n    \"text\": \"This is the updated text for the unit testing article.\",\n    \"creationDate\": \"2024-07-29T12:05:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/testing_updated.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId3}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId3}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Update Article 4",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Advanced Containerization with Docker\",\n    \"text\": \"This is the updated text for the Docker article.\",\n    \"creationDate\": \"2024-07-29T13:05:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/docker_updated.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId4}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId4}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Update Article 5",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Modern REST API Design Patterns\",\n    \"text\": \"This is the updated text for the API design article.\",\n    \"creationDate\": \"2024-07-29T14:05:00.000+00:00\",\n    \"mainImageUrl\": \"http://example.com/api_updated.jpg\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId5}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId5}}"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Read Articles",
+			"item": [
+				{
+					"name": "Get Article 1",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId1}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId1}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Article 2",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId2}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId2}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Article 3",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId3}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId3}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Article 4",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId4}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId4}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Article 5",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId5}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId5}}"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "List All Articles",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/articles",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"articles"
+					]
+				}
+			}
+		},
+		{
+			"name": "Delete Articles",
+			"item": [
+				{
+					"name": "Delete Article 1",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId1}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId1}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Delete Article 2",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId2}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId2}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Delete Article 3",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId3}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId3}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Delete Article 4",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId4}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId4}}"
+							]
+						}
+					}
+				},
+				{
+					"name": "Delete Article 5",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/articles/{{articleId5}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"articles",
+								"{{articleId5}}"
+							]
+						}
+					}
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080"
+		},
+		{
+			"key": "articleId1",
+			"value": ""
+		},
+		{
+			"key": "articleId2",
+			"value": ""
+		},
+		{
+			"key": "articleId3",
+			"value": ""
+		},
+		{
+			"key": "articleId4",
+			"value": ""
+		},
+		{
+			"key": "articleId5",
+			"value": ""
+		}
+	]
+}
