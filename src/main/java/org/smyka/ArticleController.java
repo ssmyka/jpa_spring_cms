@@ -8,6 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/articles")
+@CrossOrigin(origins = "http://localhost:3000") // Add this line to allow CORS from your React app
 public class ArticleController {
 
     @Autowired

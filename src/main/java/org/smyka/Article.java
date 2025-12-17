@@ -1,9 +1,6 @@
 package org.smyka;
 
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
+import javax.persistence.*;
 import java.util.Date;
 
 @Entity
@@ -14,6 +11,7 @@ public class Article {
     private Long id;
 
     private String title;
+    @Lob
     private String text;
     private Date creationDate;
     private String mainImageUrl;
